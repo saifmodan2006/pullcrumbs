@@ -206,11 +206,13 @@ test("recovery audit, dismissal, restoration and named filters", async ({
   await p.getByRole("button", { name: /Fix mobile search/ }).click();
   await p.getByRole("button", { name: "Resume work" }).click();
   await p.keyboard.press("Escape");
+  await expect(p.locator("p.local")).toHaveAttribute("aria-busy", "false");
   await p.goto("/w/dev/Recovery");
   await expect(p.locator(".row")).toHaveCount(1);
   await p.getByLabel("Filter activity").fill("mobile");
   await p.getByLabel("Filter name").fill("My filter");
   await p.getByRole("button", { name: "Save filter" }).click();
+  await expect(p.locator("p.local")).toHaveAttribute("aria-busy", "false");
   await p.reload();
   await p.getByRole("button", { name: "My filter", exact: true }).click();
   await expect(p.getByLabel("Filter activity")).toHaveValue("mobile");

@@ -513,8 +513,8 @@ function Body({
           <Message {...profile} />
         )}
         {personal && (
-          <p className="local">
-            Personal workspace · Notes and reminders are local to this browser.
+          <p className="local" aria-busy={p.saving}>
+            Personal workspace · {p.saving ? "Saving to this browser…" : "Notes and reminders are local to this browser."}
           </p>
         )}
         {h.error && <Message error={h.error} retry={() => h.load(h.page)} />}

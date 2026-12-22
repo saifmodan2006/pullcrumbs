@@ -12,6 +12,7 @@ export type Store = z.infer<typeof schema>;
 export function usePrivate(user: string) {
   const key = `pc:${user.toLowerCase()}`;
   const [store, update] = useState<Store>(),
+    [pending, setPending] = useState(0),
     [error, fail] = useState("");
   useEffect(() => {
     if (user)
@@ -24,13 +25,17 @@ export function usePrivate(user: string) {
       if (!user) return;
       const next = schema.parse(v);
       update(next);
-      set(key, next).catch(() => fail("Cannot save to this browser."));
+      setPending((n) => n + 1);
+      set(key, next)
+        .catch(() => fail("Cannot save to this browser."))
+        .finally(() => setPending((n) => n - 1));
     } catch {
       fail("Invalid backup. Import a PullCrumbs JSON backup.");
     }
   }
   return {
     store,
+    saving: pending > 0,
     error,
     save,
     erase: async () => {
