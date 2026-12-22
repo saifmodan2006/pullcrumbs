@@ -1,0 +1,23 @@
+$ node --test tests/*.test.ts
+PullCrumbs http://localhost:4001
+✔ OAuth state, secure session boundary, revision conflicts, deletion and sign-out (2161.159ms)
+✔ Chromium popup requests only the active GitHub repository and rejects other hosts (154.3704ms)
+✔ VS Code tree links and checkout text are read only (7.5512ms)
+✔ lookup routes (6.28ms)
+✔ aggregation counts external owners and excludes open from merge rate (1.1132ms)
+✔ recovery protects completed work, includes check evidence, ignores bots and respects replies (4.9477ms)
+✔ exports allowlist public fields and escape spreadsheet formulas (3.703ms)
+✔ GitHub adapter rejects malformed inputs before fetching (11.8289ms)
+✔ GraphQL visibility filter excludes non-public nodes and raw totals (137.4852ms)
+✔ MCP stdio handshake, tools and schema error (1267.678ms)
+✔ live public REST lookup and detail (2530.0295ms)
+✔ review priority and return context are based on visible events (3.6555ms)
+ℹ tests 12
+ℹ suites 0
+ℹ pass 12
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5630.8072
+

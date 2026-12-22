@@ -1,0 +1,20 @@
+
+Running 14 tests using 1 worker
+
+  ✓   1 [webkit] › tests/web.spec.ts:80:1 › search, coverage, filter, inspect and private notes (8.9s)
+  ✓   2 [webkit] › tests/web.spec.ts:124:1 › mobile, theme, keyboard and network failure (3.8s)
+  ✓   3 [webkit] › tests/web.spec.ts:139:1 › accessibility scan on search and personal workspace (6.2s)
+  ✓   4 [webkit] › tests/web.spec.ts:153:1 › report export, repositories and snooze (2.9s)
+  ✓   5 [webkit] › tests/web.spec.ts:195:1 › recovery audit, dismissal, restoration and named filters (3.1s)
+  ✓   6 [webkit] › tests/web.spec.ts:218:1 › program directory and local research persist (2.2s)
+  ✓   7 [webkit] › tests/web.spec.ts:239:1 › large account keeps the initial DOM bounded and supports further pages (2.3s)
+  ✓   8 [firefox] › tests/web.spec.ts:80:1 › search, coverage, filter, inspect and private notes (9.2s)
+  ✓   9 [firefox] › tests/web.spec.ts:124:1 › mobile, theme, keyboard and network failure (2.2s)
+  ✓  10 [firefox] › tests/web.spec.ts:139:1 › accessibility scan on search and personal workspace (5.8s)
+  ✓  11 [firefox] › tests/web.spec.ts:153:1 › report export, repositories and snooze (6.9s)
+  ✓  12 [firefox] › tests/web.spec.ts:195:1 › recovery audit, dismissal, restoration and named filters (7.9s)
+  ✓  13 [firefox] › tests/web.spec.ts:218:1 › program directory and local research persist (2.4s)
+  ✓  14 [firefox] › tests/web.spec.ts:239:1 › large account keeps the initial DOM bounded and supports further pages (1.9s)
+
+  14 passed (1.3m)
+

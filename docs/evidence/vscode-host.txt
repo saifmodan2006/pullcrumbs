@@ -1,0 +1,2 @@
+PullCrumbs extension activation and refresh passed
+[main 2026-12-21T19:59:57.100Z] Extension host with pid 17252 exited with code: 0, signal: unknown.

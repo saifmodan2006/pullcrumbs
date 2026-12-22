@@ -1,0 +1,76 @@
+{
+  "name": "pullcrumbs",
+  "displayName": "PullCrumbs",
+  "version": "0.1.0",
+  "publisher": "saifmodan2006",
+  "engines": {
+    "vscode": "^1.86.0"
+  },
+  "main": "./extension.cjs",
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": true
+    }
+  },
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "pullcrumbs",
+          "title": "PullCrumbs",
+          "icon": "branch.svg"
+        }
+      ]
+    },
+    "views": {
+      "pullcrumbs": [
+        {
+          "id": "pullcrumbs.today",
+          "name": "Today"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "pullcrumbs.refresh",
+        "title": "PullCrumbs: Refresh",
+        "icon": "$(refresh)"
+      },
+      {
+        "command": "pullcrumbs.copy",
+        "title": "PullCrumbs: Copy checkout command"
+      }
+    ],
+    "menus": {
+      "view/title": [
+        {
+          "command": "pullcrumbs.refresh",
+          "when": "view == pullcrumbs.today",
+          "group": "navigation"
+        }
+      ],
+      "view/item/context": [
+        {
+          "command": "pullcrumbs.copy",
+          "when": "view == pullcrumbs.today && viewItem == pull"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "PullCrumbs",
+      "properties": {
+        "pullcrumbs.user": {
+          "type": "string",
+          "scope": "application",
+          "description": "Public GitHub username"
+        },
+        "pullcrumbs.origin": {
+          "type": "string",
+          "scope": "application",
+          "default": "http://localhost:4173",
+          "description": "PullCrumbs server URL"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>PullCrumbs</title>
+    <style>
+      body {
+        color-scheme: light dark;
+        font: 14px system-ui;
+        min-width: 290px;
+        margin: 16px;
+      }
+      a {
+        color: light-dark(#204bc8, #99b7ff);
+        display: block;
+        padding: 7px 0;
+      }
+      input,
+      button {
+        padding: 8px;
+        max-width: 90%;
+      }
+      label {
+        display: block;
+        margin: 8px 0;
+      }
+      small {
+        display: block;
+        margin-top: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <h2>PullCrumbs</h2>
+    <form>
+      <label
+        >GitHub username
+        <input id="user" required pattern="[a-zA-Z0-9-]{1,39}" /></label
+      ><label
+        >Local app
+        <input
+          id="site"
+          type="url"
+          value="http://localhost:4173"
+          required /></label
+      ><button>Check repository</button>
+    </form>
+    <button id="panel">Open side panel</button>
+    <div id="output" role="status"></div>
+    <small
+      >Only the active GitHub repository and your username go to GitHub when you
+      check. Preferences stay in this browser.</small
+    >
+    <script src="popup.js"></script>
+  </body>
+</html>

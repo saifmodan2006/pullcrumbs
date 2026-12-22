@@ -1,0 +1,17 @@
+PullCrumbs http://localhost:4001
+✔ OAuth state, secure session boundary, revision conflicts, deletion and sign-out (1812.9427ms)
+✔ compare-and-swap rejects concurrent writers and survives migration (201.0846ms)
+✔ rest history crosses 1000 without losing the cursor timestamp (37.3814ms)
+✔ review threads, human reviews, checks, changed files and model consent (85.1597ms)
+✔ directory, sampled reviews, dynamic widget and stub webhook (15.5435ms)
+✔ ShipWitness checksum and exact commit binding (14.5308ms)
+✔ quota cooldown prevents further upstream calls (1.5618ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2173.8375
+

@@ -1,0 +1,15 @@
+$ playwright test --project=webkit --project=firefox --reporter=list
+
+Running 8 tests using 1 worker
+
+  ✓  1 [webkit] › tests/web.spec.ts:80:1 › search, coverage, filter, inspect and private notes (6.4s)
+  ✓  2 [webkit] › tests/web.spec.ts:119:1 › mobile, theme, keyboard and network failure (3.8s)
+  ✓  3 [webkit] › tests/web.spec.ts:134:1 › accessibility scan on search and personal workspace (6.1s)
+  ✓  4 [webkit] › tests/web.spec.ts:148:1 › report export, repositories and snooze (2.5s)
+  ✓  5 [firefox] › tests/web.spec.ts:80:1 › search, coverage, filter, inspect and private notes (8.1s)
+  ✓  6 [firefox] › tests/web.spec.ts:119:1 › mobile, theme, keyboard and network failure (2.2s)
+  ✓  7 [firefox] › tests/web.spec.ts:134:1 › accessibility scan on search and personal workspace (4.8s)
+  ✓  8 [firefox] › tests/web.spec.ts:148:1 › report export, repositories and snooze (3.0s)
+
+  8 passed (43.3s)
+

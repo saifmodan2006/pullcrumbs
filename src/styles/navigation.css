@@ -1,0 +1,57 @@
+header {
+  background: var(--sky);
+  border-bottom: 1px solid var(--line);
+}
+nav {
+  max-width: 1280px;
+  margin: auto;
+  height: 76px;
+  padding: 0 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.brand {
+  font-size: 22px;
+  letter-spacing: -0.04em;
+  font-weight: 740;
+  gap: 10px;
+}
+.brand img {
+  width: 34px;
+}
+.links {
+  gap: 34px;
+}
+nav button {
+  min-width: 36px;
+}
+nav button,
+.links a,
+.links button,
+.examples button {
+  background: none;
+  border: 0;
+  padding: 0;
+  font-size: 14px;
+  font-weight: 520;
+}
+.links a,
+.links button {
+  color: var(--muted);
+}
+.links a:hover,
+.links button:hover {
+  color: var(--blue);
+}
+.actions {
+  gap: 18px;
+}
+
+.menu {
+  display: none;
+}
+.actions button svg {
+  width: 20px;
+  height: 20px;
+}

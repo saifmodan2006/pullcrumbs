@@ -1,0 +1,62 @@
+.row {
+  border-top: 1px solid var(--line);
+  padding: 0 16px;
+  gap: 0;
+}
+.row button {
+  flex: 1;
+  justify-content: flex-start;
+  text-align: left;
+  gap: 16px;
+  border: none;
+  padding: 15px 10px;
+  background: none;
+}
+.row:hover {
+  background: var(--bg);
+}
+.row strong {
+  font-weight: 570;
+  margin-bottom: 3px;
+}
+.row small:where(:last-child:not(:first-child)) {
+  font-weight: 400;
+}
+.row button > small {
+  width: 64px;
+  text-align: right;
+}
+.row > a {
+  padding: 10px;
+  color: var(--muted);
+}
+.row > a:where(:hover) {
+  color: var(--blue);
+}
+.state {
+  font-size: 12px;
+  background: color-mix(in srgb, currentColor 9%, transparent);
+  padding: 3px 8px;
+  border-radius: 6px;
+}
+.grow {
+  min-width: 0;
+  flex: 1;
+}
+.privacy {
+  justify-content: center;
+  font-size: 13px;
+  margin: 24px 0;
+}
+footer {
+  max-width: 1080px;
+  margin: 54px auto 0;
+  padding: 25px 22px 36px;
+  color: var(--muted);
+  font-size: 13px;
+  gap: 22px;
+  flex-wrap: wrap;
+}
+footer a:first-child {
+  margin-right: auto;
+}

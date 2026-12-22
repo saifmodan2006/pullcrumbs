@@ -1,0 +1,95 @@
+.hero {
+  position: relative;
+  background: linear-gradient(var(--sky) 32%, var(--soft));
+  isolation: isolate;
+  text-align: center;
+  padding: 62px 16px 136px;
+  overflow: hidden;
+}
+.landscape {
+  position: absolute;
+  z-index: -1;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  image-rendering: pixelated;
+}
+.intro {
+  margin: auto;
+  max-width: 780px;
+}
+.intro h1 {
+  font-size: clamp(48px, 5.1vw, 74px);
+  font-weight: 670;
+  letter-spacing: -0.04em;
+  line-height: 1.04;
+  margin-bottom: 22px;
+}
+em {
+  color: var(--blue);
+  font-style: normal;
+}
+.intro p {
+  font-size: 18px;
+  line-height: 1.55;
+  letter-spacing: -0.01em;
+  margin-bottom: 30px;
+}
+.lookup {
+  display: flex;
+  align-items: center;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  gap: 10px;
+  padding: 5px 5px 5px 14px;
+}
+.big {
+  max-width: 600px;
+  margin: auto;
+  border: 1px solid #96adf1;
+  padding: 8px 8px 8px 20px;
+  border-radius: 15px;
+  box-shadow:
+    0 0 0 5px #4f7aff10,
+    0 9px 25px #2a459519;
+  gap: 14px;
+}
+.lookup input {
+  outline: none;
+  flex: 1;
+  border: 0;
+  background: none;
+  padding: 0;
+  font-size: 16px;
+}
+.big input {
+  font-size: 17px;
+}
+.big > svg {
+  width: 24px;
+  height: 24px;
+}
+.big button {
+  min-height: 48px;
+  padding: 0 22px;
+  gap: 12px;
+  font-size: 16px;
+  border-radius: 9px;
+}
+.examples {
+  justify-content: center;
+  margin: 21px auto 0;
+  gap: 15px;
+  font-size: 13px;
+  color: var(--muted);
+  flex-wrap: wrap;
+}
+.examples a {
+  font-weight: 520;
+  color: var(--blue);
+}
+.examples a:hover {
+  text-decoration: underline;
+}

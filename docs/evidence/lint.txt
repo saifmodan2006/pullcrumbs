@@ -1,0 +1,2 @@
+$ biome lint --error-on-warnings src core server.ts cli.ts mcp.ts digest.ts
+Checked 36 files in 82ms. No fixes applied.

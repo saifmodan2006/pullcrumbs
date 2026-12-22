@@ -1,0 +1,33 @@
+@import "./styles/base.css" layer(interface);
+@import "./styles/navigation.css" layer(interface);
+@import "./styles/search.css" layer(interface);
+@import "./styles/preview.css" layer(interface);
+@import "./styles/results.css" layer(interface);
+@import "./styles/dialogs.css" layer(interface);
+@import "./styles/responsive.css" layer(interface);
+@import "./styles/workspace.css" layer(interface);
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none;
+  }
+}
+@media print {
+  header,
+  footer,
+  aside,
+  .tools,
+  button:not([data-item]),
+  .private,
+  .personal {
+    display: none;
+  }
+  body,
+  .paper {
+    color: black;
+    background: white;
+  }
+  .row {
+    break-inside: avoid;
+  }
+}

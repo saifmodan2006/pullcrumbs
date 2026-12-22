@@ -1,0 +1,187 @@
+@media (max-width: 1000px) {
+  .hero {
+    padding-top: 56px;
+    padding-bottom: 150px;
+  }
+  .landscape {
+    height: 83%;
+    width: 120%;
+    left: -10%;
+  }
+  .metrics > div {
+    padding-left: 2%;
+  }
+  .previewHead {
+    padding: 20px;
+  }
+  .links {
+    gap: 20px;
+  }
+}
+@media (max-width: 760px) {
+  nav {
+    height: 64px;
+  }
+  .links,
+  .wide,
+  .ink span,
+  .previewTabs > small,
+  .lookup kbd {
+    display: none;
+  }
+  .ink {
+    text-transform: capitalize;
+    font-size: 13px;
+    padding: 0 10px;
+  }
+  .menu {
+    display: flex;
+  }
+  .actions {
+    gap: 4px;
+  }
+  .brand {
+    font-size: 18px;
+    gap: 6px;
+  }
+  .brand img {
+    width: 29px;
+  }
+  .intro h1 {
+    font-size: clamp(33px, 8.9vw, 56px);
+  }
+  .hero {
+    padding: 46px 18px 144px;
+  }
+  .intro p {
+    font-size: 16px;
+    margin: 0 auto 24px;
+    max-width: 420px;
+  }
+  .landscape {
+    height: 186px;
+    left: 0;
+    width: 100%;
+  }
+  .intro {
+    max-width: 510px;
+  }
+  .big {
+    gap: 9px;
+    padding: 6px 6px 6px 12px;
+  }
+  .big > svg {
+    width: 20px;
+  }
+  .big input {
+    font-size: 15px;
+  }
+  .big button {
+    padding: 0 12px;
+    min-height: 44px;
+    gap: 6px;
+    font-size: 14px;
+  }
+  .examples {
+    gap: 9px;
+    font-size: 12px;
+    margin-top: 16px;
+  }
+  :where(.examples) a:where(:nth-of-type(n + 3)) {
+    display: none;
+  }
+  .preview {
+    padding-top: 21px;
+    width: 92%;
+  }
+  .previewHead {
+    display: grid;
+    gap: 18px;
+    padding: 18px 15px;
+  }
+  .metrics {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .metrics > div {
+    padding: 0;
+    border: 0;
+    flex: none;
+  }
+  .metrics small {
+    font-size: 11px;
+  }
+  .metrics svg {
+    display: none;
+  }
+  .metrics b {
+    font-size: 20px;
+  }
+  .tabs {
+    gap: 15px;
+  }
+  .tabs button {
+    font-size: 13px;
+    padding: 10px 0;
+  }
+  .previewTabs {
+    padding: 0 14px;
+  }
+  .row {
+    padding: 0 8px;
+  }
+  .row button {
+    gap: 9px;
+    padding: 14px 6px;
+    align-items: flex-start;
+  }
+  .row :where(button) > small,
+  .row > a {
+    display: none;
+  }
+  .row strong {
+    font-size: 13px;
+  }
+  .row small {
+    font-size: 12px;
+  }
+  .narrow,
+  dialog > section {
+    padding: 16px;
+  }
+  .narrow {
+    width: 94%;
+    margin: 20px auto;
+  }
+  .tools input,
+  select {
+    font-size: 16px;
+  }
+  footer {
+    gap: 15px;
+  }
+  footer a:first-child {
+    width: 100%;
+  }
+}
+@media (max-width: 430px) {
+  .big button svg,
+  .actions .ink svg {
+    display: none;
+  }
+  .brand {
+    font-size: 16px;
+  }
+  .actions button {
+    min-width: 30px;
+  }
+  .ink {
+    padding: 0 8px;
+  }
+  .hero {
+    padding-inline: 13px;
+  }
+  .big input {
+    font-size: 14px;
+  }
+}

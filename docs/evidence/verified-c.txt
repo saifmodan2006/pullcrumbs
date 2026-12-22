@@ -1,0 +1,15 @@
+$ playwright test "--project=chromium" "--reporter=list"
+[WebServer] (node:14608) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 4 tests using 1 worker
+
+(node:22268) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 [chromium] › tests\web.spec.ts:80:1 › search, coverage, filter, inspect and private notes (2.5s)
+  ok 2 [chromium] › tests\web.spec.ts:119:1 › mobile, theme, keyboard and network failure (943ms)
+  ok 3 [chromium] › tests\web.spec.ts:134:1 › accessibility scan on search and personal workspace (2.8s)
+  ok 4 [chromium] › tests\web.spec.ts:148:1 › report export, repositories and snooze (1.3s)
+
+  4 passed (13.1s)
+

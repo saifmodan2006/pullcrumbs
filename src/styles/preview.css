@@ -1,0 +1,115 @@
+.preview {
+  position: relative;
+  width: min(1040px, 90%);
+  margin: 0 auto;
+  padding-top: 30px;
+}
+.previewLabel,
+.previewTabs,
+.line,
+.cmd,
+.previewHead {
+  justify-content: space-between;
+}
+.previewLabel {
+  margin-bottom: 14px;
+  font-size: 14px;
+  font-weight: 560;
+}
+.previewLabel span,
+.previewLabel a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.previewLabel a {
+  color: var(--blue);
+  font-size: 13px;
+}
+.previewLabel i {
+  width: 8px;
+  height: 8px;
+  background: var(--blue);
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px #447aff19;
+  margin-left: 4px;
+}
+.panel,
+.paper {
+  border-radius: 16px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+.previewHead {
+  padding: 26px 30px;
+  gap: 24px;
+}
+.identity {
+  gap: 12px;
+}
+.identity img {
+  background: var(--soft);
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+}
+.identity b,
+.metrics b {
+  font-size: 18px;
+  letter-spacing: -0.025em;
+}
+.identity small,
+.row strong,
+.row small {
+  display: block;
+}
+.metrics {
+  width: 68%;
+  gap: 0;
+}
+.metrics > div {
+  border-left: 1px solid var(--line);
+  padding-left: 5%;
+  flex: 1;
+}
+.metrics small {
+  font-weight: 500;
+  gap: 6px;
+}
+.metrics b {
+  font-size: 23px;
+}
+.metrics svg {
+  width: 16px;
+}
+.Merged {
+  color: var(--violet);
+}
+.Closed {
+  color: var(--red);
+}
+.Repo {
+  color: #c5780b;
+}
+.previewTabs {
+  padding: 0 26px;
+  border-top: 1px solid var(--line);
+}
+.tabs {
+  gap: 20px;
+  overflow: auto;
+}
+.tabs button {
+  border: none;
+  padding: 13px 3px;
+  border-radius: 0;
+  color: var(--muted);
+  background: none;
+  white-space: nowrap;
+  border-bottom: 2px solid transparent;
+}
+.tabs button[aria-pressed="true"] {
+  color: var(--blue);
+  border-color: var(--blue);
+}

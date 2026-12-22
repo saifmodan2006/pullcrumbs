@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS workspace (
+ account TEXT PRIMARY KEY, revision INTEGER NOT NULL, payload TEXT NOT NULL
+);
+CREATE TABLE IF NOT EXISTS sessions (
+ id TEXT PRIMARY KEY, account TEXT NOT NULL, expires BIGINT NOT NULL
+);
