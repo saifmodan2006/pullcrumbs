@@ -18,7 +18,3 @@ jobs:
       - run: pnpm exec playwright install --with-deps chromium firefox webkit
       - run: pnpm e2e
       - run: docker build -t pullcrumbs:local .
-      - uses: actions/upload-artifact@v4
-        with:
-          name: web-assets
-          path: dist
