@@ -1,6 +1,6 @@
 # PullCrumbs
 
-<a href="https://www.producthunt.com/products/pullcrumbs?launch=pullcrumbs"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1381598&theme=light" alt="PullCrumbs on Product Hunt" width="167" height="40" align="middle"></a> &nbsp; <a href="https://github.com/saifmodan2006/pullcrumbs/stargazers"><img src="https://img.shields.io/github/stars/saifmodan2006/pullcrumbs?style=for-the-badge&logo=github&label=GitHub%20Stars&color=305bfa" alt="PullCrumbs GitHub stars" align="middle"></a>
+<a href="https://www.producthunt.com/products/pullcrumbs?launch=pullcrumbs"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1381598&theme=light" alt="PullCrumbs on Product Hunt" width="167" height="40" align="middle"></a> &nbsp; <a href="https://github.com/saifmodan2006/pullcrumbs/stargazers"><img src="https://img.shields.io/github/stars/saifmodan2006/pullcrumbs?style=for-the-badge&logo=github&label=GitHub%20Stars&color=305bfa" alt="PullCrumbs GitHub stars" align="middle"></a> &nbsp; <a href="https://pullcrumbs.onrender.com/"><img src="https://img.shields.io/badge/Live%20Demo-16834a?style=for-the-badge&logo=rocket&logoColor=white" alt="PullCrumbs Live Demo" align="middle"></a>
 
 Every contribution leaves a trail.
 
