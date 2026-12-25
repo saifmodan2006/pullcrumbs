@@ -11,6 +11,7 @@ import {
   FolderGit2,
   LockKeyhole,
   Menu,
+  Star,
 } from "lucide-react";
 import { stats, type Profile, type Page } from "../core/model.ts";
 import { Trail } from "./Trail";
@@ -296,6 +297,14 @@ function App() {
       </button>
       <a href="/docs">Docs</a>
       <a href="/about">About</a>
+      <a
+        className="action"
+        href="https://github.com/saifmodan2006/pullcrumbs"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        <Star aria-hidden="true" /> Star on GitHub
+      </a>
     </>
   );
   const info =

@@ -27,7 +27,7 @@ nav button {
   min-width: 36px;
 }
 nav button,
-.links a,
+.links a:not(.action),
 .links button,
 .examples button {
   background: none;
@@ -36,11 +36,11 @@ nav button,
   font-size: 14px;
   font-weight: 520;
 }
-.links a,
+.links a:not(.action),
 .links button {
   color: var(--muted);
 }
-.links a:hover,
+.links a:not(.action):hover,
 .links button:hover {
   color: var(--blue);
 }
