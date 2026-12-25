@@ -85,6 +85,9 @@ async function setup(p: Page) {
     }),
   );
 }
+async function waitForWorkspaceSave(page: Page) {
+  await expect(page.locator("p.local")).toHaveAttribute("aria-busy", "false");
+}
 test.beforeEach(async ({ page }) => setup(page));
 test("Product Hunt badge links to the launch in both menus", async ({ page }) => {
   await page.goto("/");
@@ -143,6 +146,7 @@ test("search, coverage, filter, inspect and private notes", async ({
   await p.getByLabel("Private note").fill("private draft");
   await p.getByLabel("Collection", { exact: true }).fill("Personal");
   await p.keyboard.press("Escape");
+  await waitForWorkspaceSave(p);
   await p.reload();
   await expect(p.getByText(/private draft/)).toBeVisible();
   await expect(p.getByText(/CI failed/)).toHaveCount(1);
@@ -244,13 +248,13 @@ test("recovery audit, dismissal, restoration and named filters", async ({
   await p.getByRole("button", { name: /Fix mobile search/ }).click();
   await p.getByRole("button", { name: "Resume work" }).click();
   await p.keyboard.press("Escape");
-  await expect(p.locator("p.local")).toHaveAttribute("aria-busy", "false");
+  await waitForWorkspaceSave(p);
   await p.goto("/w/dev/Recovery");
   await expect(p.locator(".row")).toHaveCount(1);
   await p.getByLabel("Filter activity").fill("mobile");
   await p.getByLabel("Filter name").fill("My filter");
   await p.getByRole("button", { name: "Save filter" }).click();
-  await expect(p.locator("p.local")).toHaveAttribute("aria-busy", "false");
+  await waitForWorkspaceSave(p);
   await p.reload();
   await p.getByRole("button", { name: "My filter", exact: true }).click();
   await expect(p.getByLabel("Filter activity")).toHaveValue("mobile");
@@ -272,6 +276,7 @@ test("program directory and local research persist", async ({ page: p }) => {
   await p.getByRole("button", { name: "Bookmark", exact: true }).click();
   await p.getByLabel("GitHub organization").fill("team");
   await p.getByLabel("Project ideas").fill("Research");
+  await waitForWorkspaceSave(p);
   await p.reload();
   await p.getByLabel("GitHub organization").fill("team");
   await expect(p.getByLabel("Project ideas")).toHaveValue("Research");
