@@ -1,5 +1,7 @@
 # PullCrumbs
 
+[![PullCrumbs on Product Hunt](https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1381598&theme=light)](https://www.producthunt.com/products/pullcrumbs?launch=pullcrumbs)
+
 Every contribution leaves a trail.
 
 Return to your open-source work across GitHub. Search by username or paste a GitHub URL. Review inactive PRs, check the exact thread or CI run and keep a private record of what to do next.
