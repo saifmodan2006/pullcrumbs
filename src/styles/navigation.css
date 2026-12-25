@@ -21,7 +21,20 @@ nav {
   width: 34px;
 }
 .links {
-  gap: 34px;
+  gap: 20px;
+  white-space: nowrap;
+}
+.links .huntBadge {
+  margin-left: -12px;
+}
+.action.huntBadge {
+  padding: 0;
+  border: 0;
+  width: 167px;
+  flex: none;
+}
+.huntBadge:hover {
+  box-shadow: 0 0 0 2px var(--line);
 }
 .starCount {
   background: var(--soft);

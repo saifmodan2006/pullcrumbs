@@ -255,6 +255,7 @@ function useStarCount() {
 }
 function App() {
   const stars = useStarCount();
+  const [badgeUnavailable, setBadgeUnavailable] = useState(false);
   const [dark, toggle] = useState(
     localStorage.theme
       ? localStorage.theme === "dark"
@@ -340,6 +341,26 @@ function App() {
           <span className="starCount">
             {stars.toLocaleString()}
           </span>
+        )}
+      </a>
+      <a
+        className="action huntBadge"
+        href="https://www.producthunt.com/products/pullcrumbs?launch=pullcrumbs"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="PullCrumbs on Product Hunt"
+      >
+        {badgeUnavailable ? (
+          "Product Hunt"
+        ) : (
+          <img
+            src={`https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1381598&theme=${dark ? "dark" : "light"}`}
+            width="167"
+            height="40"
+            alt="PullCrumbs on Product Hunt"
+            referrerPolicy="no-referrer"
+            onError={() => setBadgeUnavailable(true)}
+          />
         )}
       </a>
     </>

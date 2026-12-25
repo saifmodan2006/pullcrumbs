@@ -43,6 +43,7 @@ app.use(
 							"'self'",
 							"data:",
 							"https://avatars.githubusercontent.com",
+							"https://api.producthunt.com/widgets/embed-image/v1/featured.svg",
 							"https://github.com",
 						],
 						"upgrade-insecure-requests": null,

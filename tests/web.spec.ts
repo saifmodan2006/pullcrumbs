@@ -1,6 +1,12 @@
 import { test, expect, type Page } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 async function setup(p: Page) {
+  await p.route("https://api.producthunt.com/widgets/embed-image/**", (r) =>
+    r.fulfill({
+      contentType: "image/svg+xml",
+      body: '<svg xmlns="http://www.w3.org/2000/svg" width="250" height="60"/>',
+    }),
+  );
   await p.route("**/api/repo?repo=saifmodan2006%2Fpullcrumbs*", (r) =>
     r.fulfill({ json: { stargazers_count: 0 } }),
   );
@@ -80,6 +86,20 @@ async function setup(p: Page) {
   );
 }
 test.beforeEach(async ({ page }) => setup(page));
+test("Product Hunt badge links to the launch in both menus", async ({ page }) => {
+  await page.goto("/");
+  const badge = page.getByRole("link", { name: "PullCrumbs on Product Hunt" });
+  await expect(badge).toHaveAttribute(
+    "href",
+    "https://www.producthunt.com/products/pullcrumbs?launch=pullcrumbs",
+  );
+  await expect(badge.locator("img")).toHaveAttribute("src", /post_id=1381598&theme=light/);
+  await page.locator("#theme").click();
+  await expect(badge.locator("img")).toHaveAttribute("src", /theme=dark/);
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.getByRole("button", { name: "Navigation" }).click();
+  await expect(badge).toBeVisible();
+});
 test("GitHub star count updates in desktop and mobile navigation", async ({ page }) => {
   await page.clock.install();
   await page.goto("/");
