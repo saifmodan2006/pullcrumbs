@@ -5,8 +5,8 @@ const browser = await chromium.launch();
 for (const [file, path, width, height] of [
   ["home", "", 1440, 960],
   ["mobile", "", 390, 844],
-  ["workspace", "w/saifmodan2006/Today", 1280, 900],
-  ["profile", "u/saifmodan2006", 390, 844],
+  ["workspace", "w/antfu/Today", 1280, 900],
+  ["profile", "u/antfu", 390, 844],
 ]) {
   const p = await browser.newPage({
     viewport: { width, height },

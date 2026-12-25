@@ -19,7 +19,7 @@ pnpm dev
 
 Visit [localhost](http://localhost:4173). No keys, sign-in or paid services are needed. Production uses `pnpm build` followed by `pnpm start`. If the default port is occupied, set PORT to an available port before starting the server.
 
-1. Search a username. The landing page preview reads Saif Modan's public activity.
+1. Search a username. The landing page preview reads @antfu’s public activity.
 2. Use Load older PRs for more history. Explore repositories and filter by state or owner.
 3. Open workspace → Recovery. Check small batches or open a specific PR to retrieve current review and CI evidence. Check the warnings before acting.
 4. Pin a PR, name a collection, add a private note, schedule a reminder or snooze. Open Inbox for due items. The browser must be open and the workspace reloaded for new data.

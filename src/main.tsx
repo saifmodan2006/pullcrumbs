@@ -36,7 +36,7 @@ const [_, route, name, view, kind, num] = location.pathname
       return "";
     }
   });
-const sample = "saifmodan2006";
+const sample = "antfu";
 const workspace = route === "w",
   user = workspace || route === "u" ? name : localStorage.last || sample;
 const docs: Record<string, string[]> = {
