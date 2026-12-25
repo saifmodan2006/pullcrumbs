@@ -23,6 +23,15 @@ nav {
 .links {
   gap: 34px;
 }
+.starCount {
+  background: var(--soft);
+  color: var(--blue);
+  border-radius: 12px;
+  padding: 1px 7px;
+  font-size: 12px;
+  font-weight: 650;
+  white-space: nowrap;
+}
 nav button {
   min-width: 36px;
 }

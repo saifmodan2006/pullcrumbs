@@ -1,6 +1,9 @@
 import { test, expect, type Page } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 async function setup(p: Page) {
+  await p.route("**/api/repo?repo=saifmodan2006%2Fpullcrumbs*", (r) =>
+    r.fulfill({ json: { stargazers_count: 0 } }),
+  );
   const profile = {
     login: "dev",
     name: "Tester",
@@ -77,6 +80,21 @@ async function setup(p: Page) {
   );
 }
 test.beforeEach(async ({ page }) => setup(page));
+test("GitHub star count updates in desktop and mobile navigation", async ({ page }) => {
+  await page.clock.install();
+  await page.goto("/");
+  const link = page.getByRole("link", { name: /Star on GitHub/ });
+  await expect(link).toHaveAttribute("href", "https://github.com/saifmodan2006/pullcrumbs");
+  await expect(link.locator(".starCount")).toHaveText("0");
+  await page.route("**/api/repo?*", (r) =>
+    r.fulfill({ json: { stargazers_count: 42 } }),
+  );
+  await page.clock.fastForward(180_000);
+  await expect(link.locator(".starCount")).toHaveText("42");
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.getByRole("button", { name: "Navigation" }).click();
+  await expect(link.locator(".starCount")).toHaveText("42");
+});
 test("search, coverage, filter, inspect and private notes", async ({
   page: p,
 }) => {

@@ -17,6 +17,7 @@ import { stats, type Profile, type Page } from "../core/model.ts";
 import { Trail } from "./Trail";
 import {
   Lookup,
+  api,
   Github,
   Rows,
   Modal,
@@ -222,7 +223,38 @@ function Home({ dark }: { dark: boolean }) {
     </main>
   );
 }
+const project = "saifmodan2006/pullcrumbs";
+function useStarCount() {
+  const [stars, setStars] = useState<number>();
+  useEffect(() => {
+    const controller = new AbortController();
+    async function refresh() {
+      if (document.hidden) return;
+      try {
+        const { stargazers_count } = await api<{ stargazers_count: number }>(
+          "repo",
+          { repo: project },
+          controller.signal,
+        );
+        if (Number.isSafeInteger(stargazers_count) && stargazers_count >= 0)
+          setStars(stargazers_count);
+      } catch {
+        // Keep the last known count when GitHub is unavailable.
+      }
+    }
+    refresh();
+    const timer = setInterval(refresh, 180_000);
+    document.addEventListener("visibilitychange", refresh);
+    return () => {
+      controller.abort();
+      clearInterval(timer);
+      document.removeEventListener("visibilitychange", refresh);
+    };
+  }, []);
+  return stars;
+}
 function App() {
+  const stars = useStarCount();
   const [dark, toggle] = useState(
     localStorage.theme
       ? localStorage.theme === "dark"
@@ -299,11 +331,16 @@ function App() {
       <a href="/about">About</a>
       <a
         className="action"
-        href="https://github.com/saifmodan2006/pullcrumbs"
+        href={`https://github.com/${project}`}
         target="_blank"
         rel="noopener noreferrer"
       >
         <Star aria-hidden="true" /> Star on GitHub
+        {stars !== undefined && (
+          <span className="starCount">
+            {stars.toLocaleString()}
+          </span>
+        )}
       </a>
     </>
   );
